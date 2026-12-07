@@ -4,10 +4,10 @@
 Name:		texlive-%{tl_name}
 Epoch:		1
 Version:	2.0.3
-Release:	%{tl_revision}.1
+Release:	%{tl_revision}.2
 Summary:	Create tagged and structured PDF files
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/accessibility
+URL:		https://ctan.org/pkg/%{tl_name}
 License:	lppl1.3c
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/accessibility.r%{tl_revision}.tar.xz
 Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/accessibility.doc.r%{tl_revision}.tar.xz
